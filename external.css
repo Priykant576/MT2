@@ -1,0 +1,41 @@
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px 40px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.box {
+    border: 2px solid gray;
+    padding: 10px;
+    margin-bottom: 12px;
+}
+
+.block {
+    background-color: #eeeeff;
+}
+
+.inline {
+    background-color: #eeffee;
+}
+
+.inline-block {
+    background-color: #ffeeee;
+}
+
+nav a {
+    background-color: #293b91;
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    margin: 2px;
+}
+
+/* Block Display */
+.block nav a {
+    display: block;
+    width: 115px;
+    height: 20
